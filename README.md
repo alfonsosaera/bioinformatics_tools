@@ -347,6 +347,12 @@ A comprehensive comparison of strategies for integrating single-cell RNA sequenc
   - [https://www.linkedin.com/feed/update/urn:li:share:7421589330646749184](https://www.linkedin.com/feed/update/urn:li:share:7421589330646749184)
   - [https://www.linkedin.com/feed/update/urn:li:share:7128366101410816006/](https://www.linkedin.com/feed/update/urn:li:share:7128366101410816006/)
 
+#### CellDiffusion
+Graph-based diffusion framework that models cell-cell associations to integrate scRNA-seq batches while preserving cell-type structure.
+- Paper: [https://www.science.org/doi/10.1126/sciadv.aed4155](https://www.science.org/doi/10.1126/sciadv.aed4155)
+- Code: [https://github.com/CZCBLab/CellDiffusion](https://github.com/CZCBLab/CellDiffusion)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7528130127826919424](https://www.linkedin.com/feed/update/urn:li:share:7528130127826919424)
+
 #### Continual Learning (CL) & Relative Representations (RR) Mapping
 Expand single-cell atlases and link observational atlases to perturbational datasets using robust case–control integration without catastrophic forgetting
 - Paper: [https://www.biorxiv.org/content/10.64898/2026.03.03.708171v3](https://www.biorxiv.org/content/10.64898/2026.03.03.708171v3)
@@ -446,6 +452,20 @@ Computational algorithm for scRNA-seq cell-type identification addressing false-
 - Paper: [https://www.nature.com/articles/s41467-023-43406-9](https://www.nature.com/articles/s41467-023-43406-9)
 - Code: [https://bitbucket.org/scottyler892/anticor_features/src/main/](https://bitbucket.org/scottyler892/anticor_features/src/main/)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7170072031969886208/](https://www.linkedin.com/feed/update/urn:li:share:7170072031969886208/)
+
+#### Bonsai
+Bayesian tree-based method that models high-dimensional single-cell data to infer developmental trajectories while preserving pairwise distances for visualization.
+- Paper: [https://doi.org/10.1038/s41587-026-03220-2](https://doi.org/10.1038/s41587-026-03220-2)
+- Website: [https://bonsai.unibas.ch](https://bonsai.unibas.ch)
+- Website: [https://doi.org/10.5281/zenodo.20370956](https://doi.org/10.5281/zenodo.20370956)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7528840043138916352](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528840043138916352)
+
+#### CellMentor
+Supervised NMF method that learns cell-type-informed factors from labeled scRNA-seq references and projects query cells into the resulting embedding.
+- Paper: [https://doi.org/10.1038/s41467-025-67088-7](https://doi.org/10.1038/s41467-025-67088-7)
+- Code: [https://github.com/petrenkokate/CellMentor](https://github.com/petrenkokate/CellMentor)
+- Code: [https://github.com/petrenkokate/CellMentor_paper](https://github.com/petrenkokate/CellMentor_paper)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7529546938040537089](https://www.linkedin.com/feed/update/urn:li:share:7529546938040537089)
 
 #### CellScope
 Manifold-fitting framework that constructs multi-level cellular atlases with tree-structured visualizations.
@@ -613,6 +633,13 @@ cell-cycle-prediction_using_ML is a consensus-labeled deep learning and ensemble
 - Code: [https://github.com/Mituvinci/cell-cycle-prediction_using_ML](https://github.com/Mituvinci/cell-cycle-prediction_using_ML)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7501627978783580161](https://www.linkedin.com/feed/update/urn:li:share:7501627978783580161)
 
+#### CellMentor
+Supervised NMF method that learns cell-type-informed factors from labeled scRNA-seq references and projects query cells into the resulting embedding.
+- Paper: [https://doi.org/10.1038/s41467-025-67088-7](https://doi.org/10.1038/s41467-025-67088-7)
+- Code: [https://github.com/petrenkokate/CellMentor](https://github.com/petrenkokate/CellMentor)
+- Code: [https://github.com/petrenkokate/CellMentor_paper](https://github.com/petrenkokate/CellMentor_paper)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7529546938040537089](https://www.linkedin.com/feed/update/urn:li:share:7529546938040537089)
+
 #### CellTypeAI
 CellTypeAI uses local LLMs with retrieval-augmented context to annotate pre-clustered scRNA-seq datasets within Scanpy workflows.
 - Paper: [https://academic.oup.com/bioinformatics/article/42/Supplement_2/btag425/8767271](https://academic.oup.com/bioinformatics/article/42/Supplement_2/btag425/8767271)
@@ -774,6 +801,13 @@ Python package for participant-level differential analysis of longitudinal singl
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7137017480358600704/](https://www.linkedin.com/feed/update/urn:li:share:7137017480358600704/)
 
 ### Trajectory Inference & Pseudotime
+
+#### Bonsai
+Bayesian tree-based method that models high-dimensional single-cell data to infer developmental trajectories while preserving pairwise distances for visualization.
+- Paper: [https://doi.org/10.1038/s41587-026-03220-2](https://doi.org/10.1038/s41587-026-03220-2)
+- Website: [https://bonsai.unibas.ch](https://bonsai.unibas.ch)
+- Website: [https://doi.org/10.5281/zenodo.20370956](https://doi.org/10.5281/zenodo.20370956)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7528840043138916352](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528840043138916352)
 
 #### CellPace
 Temporal diffusion-forcing framework that learns continuous developmental dynamics from single-cell data.
@@ -1279,6 +1313,13 @@ Single-cell corpus and benchmarking resource for testing how pretraining dataset
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7526668045889748993](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526668045889748993)
 
 ### Visualization & Interactive Exploration
+
+#### Bonsai
+Bayesian tree-based method that models high-dimensional single-cell data to infer developmental trajectories while preserving pairwise distances for visualization.
+- Paper: [https://doi.org/10.1038/s41587-026-03220-2](https://doi.org/10.1038/s41587-026-03220-2)
+- Website: [https://bonsai.unibas.ch](https://bonsai.unibas.ch)
+- Website: [https://doi.org/10.5281/zenodo.20370956](https://doi.org/10.5281/zenodo.20370956)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7528840043138916352](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528840043138916352)
 
 #### MultiModalGraphics
 R package for graphical integration of multi-omics datasets, embedding p-values, q-values, fold-changes and feature counts directly into heatmaps and volcano plots.
@@ -1992,6 +2033,13 @@ Integration of single-cell genomics with metagenomics to improve the quality and
 
 ### Experimental Technologies
 
+#### Aggregate DVP
+Spatial proteomics workflow that combines AI-guided imaging, laser microdissection, and mass spectrometry to profile morphologically defined protein aggregates and matched compartments.
+- Paper: [https://www.biorxiv.org/content/10.64898/2026.10.30.763157v2](https://www.biorxiv.org/content/10.64898/2026.10.30.763157v2)
+- Code: [https://github.com/MannLabs/alphapepCools](https://github.com/MannLabs/alphapepCools)
+- Code: [https://github.com/MarcMarc94/aggregateDVP_analysis](https://github.com/MarcMarc94/aggregateDVP_analysis)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7528468844479188993](https://www.linkedin.com/feed/update/urn:li:share:7528468844479188993)
+
 #### DBiTplus
 Method that integrates sequencing-based spatial transcriptomics with high-plex immunofluorescence imaging on the same tissue section.
 - Code: [https://github.com/Janezjz/DBiT-plus/](https://github.com/Janezjz/DBiT-plus/)
@@ -2102,6 +2150,13 @@ Python/PyTorch toolkit for modeling spatial dependency and enforcing spatial coh
 - Paper: [https://link.springer.com/article/10.1186/s13059-023-03138-x](https://link.springer.com/article/10.1186/s13059-023-03138-x)
 - Code: [https://github.com/JiayuSuPKU/Smoother/](https://github.com/JiayuSuPKU/Smoother/)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7148931352652931072/](https://www.linkedin.com/feed/update/urn:li:share:7148931352652931072/)
+
+#### SpaceBlocks
+Snakemake workflow that standardizes platform-specific spatial transcriptomics data in AnnData and coordinates expert-supervised QC, annotation, and cohort-level downstream analysis.
+- Paper: [http://biorxiv.org/content/10.64898/2026.10.30.763100v1](http://biorxiv.org/content/10.64898/2026.10.30.763100v1)
+- Code: [https://github.com/cbib/SpaceBlocks](https://github.com/cbib/SpaceBlocks)
+- Website: [https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows/cbib/SpaceBlocks.html](https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows/cbib/SpaceBlocks.html)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7529821251586990080](https://www.linkedin.com/feed/update/urn:li:share:7529821251586990080)
 
 #### SpaceTrooper
 SpaceTrooper is a technology-independent, data-driven quality control framework that computes an integrated per-cell quality score without fixed thresholds.
@@ -2402,6 +2457,13 @@ CANVAS is an AI platform that infers tumor ecological habitats from routine H&E 
 - Code: [https://github.com/lilab-stanford/CANVAS](https://github.com/lilab-stanford/CANVAS)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7492939750392180736](https://www.linkedin.com/feed/update/urn:li:ugcPost:7492939750392180736)
 
+#### Celldega
+Python and JavaScript toolkit for interactive visualization and neighborhood-level analysis of large spatial omics datasets.
+- Paper: [https://www.biorxiv.org/content/10.64898/2026.08.13.744672v2](https://www.biorxiv.org/content/10.64898/2026.08.13.744672v2)
+- Code: [https://github.com/broadinstitute/celldega](https://github.com/broadinstitute/celldega)
+- Website: [https://broadinstitute.github.io/celldega/](https://broadinstitute.github.io/celldega/)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7529204846021869568](https://www.linkedin.com/feed/update/urn:li:share:7529204846021869568)
+
 #### ClusToRa
 ClusToRa is a niche-centric framework that identifies high-density cellular territories and quantifies cell-type recruitment using a fixed-position null model.
 - Paper: [https://doi.org/10.64898/2026.05.23.727398](https://doi.org/10.64898/2026.05.23.727398)
@@ -2603,6 +2665,13 @@ Topography-aware optimal transport framework for aligning spatial omics data.
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7458778125741481984](https://www.linkedin.com/feed/update/urn:li:ugcPost:7458778125741481984)
 
 ### Visualization & Interactive Exploration
+
+#### Celldega
+Python and JavaScript toolkit for interactive visualization and neighborhood-level analysis of large spatial omics datasets.
+- Paper: [https://www.biorxiv.org/content/10.64898/2026.08.13.744672v2](https://www.biorxiv.org/content/10.64898/2026.08.13.744672v2)
+- Code: [https://github.com/broadinstitute/celldega](https://github.com/broadinstitute/celldega)
+- Website: [https://broadinstitute.github.io/celldega/](https://broadinstitute.github.io/celldega/)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7529204846021869568](https://www.linkedin.com/feed/update/urn:li:share:7529204846021869568)
 
 #### DEEP SPATIAL
 DEEP SPATIAL is a generative framework that reconstructs continuous 3D tissue microenvironments from sparse 2D spatial omics slices.
@@ -3273,6 +3342,13 @@ scFAIR is a consortium of resources providing added-value curation and metadata 
 - Website: [https://www.sc-fair.org/](https://www.sc-fair.org/)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7487218526395682816](https://www.linkedin.com/feed/update/urn:li:ugcPost:7487218526395682816)
 
+#### scFlowReport
+Configuration-driven workflow that combines differential expression, regulon, cell-cell communication, and enrichment analyses of annotated scRNA-seq data into a reproducible report.
+- Paper: [https://www.mdpi.com/2218-273X/16/9/1288](https://www.mdpi.com/2218-273X/16/9/1288)
+- Code: [https://github.com/ibclab-hub/scFlowReport](https://github.com/ibclab-hub/scFlowReport)
+- Website: [https://ibclab-hub.github.io/scFlowReport/example/Skin/](https://ibclab-hub.github.io/scFlowReport/example/Skin/)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7527821089696071680](https://www.linkedin.com/feed/update/urn:li:share:7527821089696071680)
+
 #### scPortrait
 Scverse package and file format for large-scale single-cell imaging and multimodal analysis.
 - Paper: [https://www.biorxiv.org/content/10.1101/2025.09.22.677590v1](https://www.biorxiv.org/content/10.1101/2025.09.22.677590v1)
@@ -3290,6 +3366,13 @@ Toolkit designed to overcome scalability limits in single-cell RNA-seq analysis.
 - Paper: [https://www.biorxiv.org/content/10.1101/2025.08.04.668429v2](https://www.biorxiv.org/content/10.1101/2025.08.04.668429v2)
 - Code: [https://github.com/SingleRust](https://github.com/SingleRust)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7365780434359660547](https://www.linkedin.com/feed/update/urn:li:share:7365780434359660547)
+
+#### SpaceBlocks
+Snakemake workflow that standardizes platform-specific spatial transcriptomics data in AnnData and coordinates expert-supervised QC, annotation, and cohort-level downstream analysis.
+- Paper: [http://biorxiv.org/content/10.64898/2026.10.30.763100v1](http://biorxiv.org/content/10.64898/2026.10.30.763100v1)
+- Code: [https://github.com/cbib/SpaceBlocks](https://github.com/cbib/SpaceBlocks)
+- Website: [https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows/cbib/SpaceBlocks.html](https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows/cbib/SpaceBlocks.html)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7529821251586990080](https://www.linkedin.com/feed/update/urn:li:share:7529821251586990080)
 
 #### SpatialData
 Recently published in Nature Methods by Josh Moore, Fabian J. Theis, Oliver Stegle & others.
