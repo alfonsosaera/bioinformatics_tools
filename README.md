@@ -828,6 +828,13 @@ Temporal single-cell AI model that forecasts long-range cell-state trajectories 
 - Code: [https://github.com/EperLuo/CellTempo](https://github.com/EperLuo/CellTempo)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7429909402524155904](https://www.linkedin.com/feed/update/urn:li:share:7429909402524155904)
 
+#### CytoTRACE 2
+Gene-set binary network that predicts developmental potency classes and calibrated potential scores from single-cell RNA-seq profiles.
+- Paper: [https://doi.org/10.1038/s41592-025-02857-2](https://doi.org/10.1038/s41592-025-02857-2)
+- Code: [https://github.com/digitalcytometry/cytotrace2](https://github.com/digitalcytometry/cytotrace2)
+- Website: [https://cytotrace2.stanford.edu](https://cytotrace2.stanford.edu)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7531376762048389120](https://www.linkedin.com/feed/update/urn:li:share:7531376762048389120)
+
 #### FIERCE
 FIERCE is a bottom-up framework that reconstructs single-cell differentiation trajectories by predicting changes in transcriptional entropy.
 - Paper: [https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag516/8733396?login=false](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag516/8733396?login=false)
@@ -1231,6 +1238,11 @@ UniVI is a mixture-of-experts beta-variational autoencoder that integrates multi
 
 ### Simulation & Benchmarking
 
+#### AtlasCompleteness
+Simulation-based framework that uses Chao2 richness estimation to assess single-cell atlas completeness and sampling sufficiency.
+- Paper: [https://doi.org/10.1038/s41467-026-78221-5](https://doi.org/10.1038/s41467-026-78221-5)
+- Code: [https://github.com/mitroe/AtlasCompleteness/](https://github.com/mitroe/AtlasCompleteness/)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7530357783443996672](https://www.linkedin.com/feed/update/urn:li:ugcPost:7530357783443996672)
 
 #### DANCE
 Automated preprocessing recommendation platform, support deep learning models for large-scale analysis of single-cell gene expression data, and establish a benchmark platform for computational methods in single-cell analysis.
@@ -1410,6 +1422,13 @@ First independent evaluation of clustering-based approaches for predicting TCR-e
 - Paper: [https://www.sciencedirect.com/science/article/pii/S266711902400003X?via%3Dihub](https://www.sciencedirect.com/science/article/pii/S266711902400003X?via%3Dihub)
 - Code: [https://github.com/hudsondan/tcr-scapes](https://github.com/hudsondan/tcr-scapes)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7170683566878515200/](https://www.linkedin.com/feed/update/urn:li:share:7170683566878515200/)
+
+#### TCR-TRANSLATE
+Sequence-to-sequence framework that generates antigen-specific TCR CDR3β sequences conditioned on peptide–MHC inputs.
+- Paper: [https://doi.org/10.1038/s42256-025-01096-6](https://doi.org/10.1038/s42256-025-01096-6)
+- Code: [https://github.com/pirl-unc/tcr_translate](https://github.com/pirl-unc/tcr_translate)
+- Website: [https://huggingface.co/dkarthikeyan1/tcrt5_ft_tcrdb](https://huggingface.co/dkarthikeyan1/tcrt5_ft_tcrdb)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7532357966952308736](https://www.linkedin.com/feed/update/urn:li:share:7532357966952308736)
 
 #### TCRscape
 Open-source Python toolkit for high-resolution clonotype discovery, integrating full-length TCR sequencing with gene expression and surface protein data, optimized for BD Rhapsody multi-omics.
@@ -1684,6 +1703,13 @@ Database harmonizing 44 single-cell perturbation-response datasets (transcriptom
 - Code: [https://github.com/sanderlab/scPerturb](https://github.com/sanderlab/scPerturb)
 - Website: [https://projects.sanderlab.org/scperturb/](https://projects.sanderlab.org/scperturb/)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7161365251462975492/](https://www.linkedin.com/feed/update/urn:li:share:7161365251462975492/)
+
+#### SHERLOCK
+Structured variational autoencoder that models single-cell perturbations as sparse latent interventions for causal and counterfactual response prediction.
+- Paper: [https://www.biorxiv.org/content/10.64898/2026.09.25.754573v1](https://www.biorxiv.org/content/10.64898/2026.09.25.754573v1)
+- Code: [https://github.com/azizilab/SHERLOCK](https://github.com/azizilab/SHERLOCK)
+- Code: [https://github.com/azizilab/SHERLOCK_Reproducibility](https://github.com/azizilab/SHERLOCK_Reproducibility)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7532083669134409729](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532083669134409729)
 
 #### Squidiff
 Diffusion-based framework for modeling how cells develop and respond to perturbations across diverse biological contexts.
