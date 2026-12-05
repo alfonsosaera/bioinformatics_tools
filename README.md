@@ -627,6 +627,7 @@ ViScore scores local and global structure preservation in single-cell RNA-seq em
 - Code: [https://github.com/saeyslab/ViVAE](https://github.com/saeyslab/ViVAE)
 - Code: [https://github.com/saeyslab/ViScore](https://github.com/saeyslab/ViScore)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7534293449517236224](https://www.linkedin.com/feed/update/urn:li:ugcPost:7534293449517236224)
+- 'Love, DNA & Code' blog post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7534293449517236224](https://lovednacodeblog.com/post/2026-11-16-vivae-viscore/)
 
 ### Cell Type Annotation
 
