@@ -558,6 +558,12 @@ ReconEval is a benchmark framework to systematically evaluate how well different
 - Code: [https://github.com/theislab/ReconEval](https://github.com/theislab/ReconEval)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7492600999853924352](https://www.linkedin.com/feed/update/urn:li:ugcPost:7492600999853924352)
 
+#### scClustBench
+scClustBench is an R pipeline that evaluates single-cell RNA-seq clustering partitions across embeddings using label-free quality metrics and reproducibility checks.
+- Paper: [https://doi.org/10.26508/lsa.202603861](https://doi.org/10.26508/lsa.202603861)
+- Code: [https://github.com/rutgers-cailab/scClustBench/](https://github.com/rutgers-cailab/scClustBench/)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7534663120888332288](https://www.linkedin.com/feed/update/urn:li:share:7534663120888332288)
+
 #### scConcept
 Transformer-based contrastive learning framework for technology-agnostic single-cell embeddings that directly optimizes biologically meaningful cell representations.
 - Paper: [https://www.biorxiv.org/content/10.1101/2025.10.14.682419v1](https://www.biorxiv.org/content/10.1101/2025.10.14.682419v1)
@@ -614,6 +620,13 @@ Unsupervised self-supervised graph diffusion framework to resolve fine-grained f
 - Paper: [https://doi.org/10.1101/2025.01.01.631041](https://doi.org/10.1101/2025.01.01.631041)
 - Website: [https://fullblackwolf.github.io/TOGGLE/](https://fullblackwolf.github.io/TOGGLE/)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7457796916454752257](https://www.linkedin.com/feed/update/urn:li:ugcPost:7457796916454752257)
+
+#### ViScore & ViVAE
+ViScore scores local and global structure preservation in single-cell RNA-seq embeddings, while ViVAE uses a regularized variational autoencoder to preserve multiscale structure.
+- Paper: [https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00242-5](https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00242-5)
+- Code: [https://github.com/saeyslab/ViVAE](https://github.com/saeyslab/ViVAE)
+- Code: [https://github.com/saeyslab/ViScore](https://github.com/saeyslab/ViScore)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7534293449517236224](https://www.linkedin.com/feed/update/urn:li:ugcPost:7534293449517236224)
 
 ### Cell Type Annotation
 
@@ -2250,6 +2263,12 @@ BatchSVG is a method to identify spatially variable genes biased by known techni
 - R package: [https://bioconductor.org/packages/BatchSVG](https://bioconductor.org/packages/BatchSVG)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7500549882265444353](https://www.linkedin.com/feed/update/urn:li:ugcPost:7500549882265444353)
 
+#### CORAL
+CORAL is a deep generative model that integrates spatial omics modalities across resolutions to recover single-cell profiles and identify spatial domains.
+- Paper: [https://www.nature.com/articles/s41588-026-02821-6](https://www.nature.com/articles/s41588-026-02821-6)
+- Code: [https://github.com/zou-group/CORAL](https://github.com/zou-group/CORAL)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7533542267114926080](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533542267114926080)
+
 #### DeepSpot-M
 DeepSpot-M is a multimodal foundation model that predicts spatial gene expression from routine H&E histology using biological-query embeddings.
 - Paper: [https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1)
@@ -2324,6 +2343,12 @@ CellCharter is able to automatically identify spatial domains and offers a suite
 - Paper: [https://www.nature.com/articles/s41588-023-01588-4](https://www.nature.com/articles/s41588-023-01588-4)
 - Code: [https://github.com/CSOgroup/cellcharter](https://github.com/CSOgroup/cellcharter)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7143586032620404738/](https://www.linkedin.com/feed/update/urn:li:share:7143586032620404738/)
+
+#### CORAL
+CORAL is a deep generative model that integrates spatial omics modalities across resolutions to recover single-cell profiles and identify spatial domains.
+- Paper: [https://www.nature.com/articles/s41588-026-02821-6](https://www.nature.com/articles/s41588-026-02821-6)
+- Code: [https://github.com/zou-group/CORAL](https://github.com/zou-group/CORAL)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7533542267114926080](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533542267114926080)
 
 #### DEEP SPATIAL
 DEEP SPATIAL is a generative framework that reconstructs continuous 3D tissue microenvironments from sparse 2D spatial omics slices.
@@ -2632,6 +2657,12 @@ STGBench is a spot-level sequencing simulation platform that generates paired sp
 
 ### Multi-sample Spatial Integration
 
+#### CORAL
+CORAL is a deep generative model that integrates spatial omics modalities across resolutions to recover single-cell profiles and identify spatial domains.
+- Paper: [https://www.nature.com/articles/s41588-026-02821-6](https://www.nature.com/articles/s41588-026-02821-6)
+- Code: [https://github.com/zou-group/CORAL](https://github.com/zou-group/CORAL)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7533542267114926080](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533542267114926080)
+
 #### MGW
 Metric-learning framework that aligns spatial multiomics datasets by learning modality-specific Riemannian pull-back metrics on a shared spatial base.
 - Code: [https://github.com/raphael-group/MGW](https://github.com/raphael-group/MGW)
@@ -2751,6 +2782,13 @@ SPython toolkit for analyzing spatial transcriptomics data, combining gene expre
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7137380263487000576/](https://www.linkedin.com/feed/update/urn:li:share:7137380263487000576/)
 
 ### Simulation & Benchmarking
+
+#### cadasSTre
+cadasSTre benchmarks sequencing-based spatial transcriptomics platforms using standardized tissue references, processing and performance metrics.
+- Paper: [https://doi.org/10.1038/s41592-024-02325-3](https://doi.org/10.1038/s41592-024-02325-3)
+- Code: [https://github.com/YOU-k/cadasSTre](https://github.com/YOU-k/cadasSTre)
+- Website: [https://genographix.com](https://genographix.com)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7533203542812045313](https://www.linkedin.com/feed/update/urn:li:share:7533203542812045313)
 
 #### Imaging-based ST Platform Comparison (FFPE)
 Systematic head-to-head comparison of CosMx, MERFISH and Xenium (unimodal and multimodal) imaging-based single-cell spatial transcriptomics platforms on FFPE tumor samples.
@@ -3341,6 +3379,13 @@ Neuroblastoma Cell Atlas is a single-cell atlas and tumor surface antigen panel 
 - Paper: [https://www.mdpi.com/2073-4409/15/13/1139](https://www.mdpi.com/2073-4409/15/13/1139)
 - Website: [http://neuroblastomacellatlas.org](http://neuroblastomacellatlas.org)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7503086594266955776](https://www.linkedin.com/feed/update/urn:li:share:7503086594266955776)
+
+#### PANGEA
+PANGEA is a single-cell and spatial reference atlas and toolkit for comparing cell types and multicellular disease responses across organs and conditions.
+- Paper: [https://doi.org/10.1038/s41592-026-03295-4](https://doi.org/10.1038/s41592-026-03295-4)
+- Code: [https://github.com/srkim727/pangeapy](https://github.com/srkim727/pangeapy)
+- Website: [https://pangeapy.org/](https://pangeapy.org/)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7534909774702891009](https://www.linkedin.com/feed/update/urn:li:ugcPost:7534909774702891009)
 
 #### rapids-singlecell
 GPU-accelerated framework for scalable single-cell analysis operating directly on AnnData.
