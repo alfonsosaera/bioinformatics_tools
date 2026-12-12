@@ -965,7 +965,19 @@ Comprehensive RNA velocity framework modeling gene regulation, transcription, an
 - Code: [https://github.com/lijc0804/TSvelo](https://github.com/lijc0804/TSvelo)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7460698139377934336](https://www.linkedin.com/feed/update/urn:li:share:7460698139377934336)
 
+#### velotest
+velotest statistically tests whether low-dimensional single-cell RNA velocity embeddings preserve the direction of high-dimensional velocity vectors.
+- Paper: [https://doi.org/10.1038/s41467-026-78669-5](https://doi.org/10.1038/s41467-026-78669-5)
+- Code: [https://github.com/mackelab/velocity-hypothesis-test](https://github.com/mackelab/velocity-hypothesis-test)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7536815132958461953](https://www.linkedin.com/feed/update/urn:li:share:7536815132958461953)
+
 ### Gene Regulatory Network Inference
+
+#### ADInteractome
+ADInteractome analyzes neural-network interaction states from single-nucleus RNA-seq to identify cell-type-specific gene interactions associated with Alzheimer’s disease.
+- Paper: [https://doi.org/10.1093/bib/bbag601](https://doi.org/10.1093/bib/bbag601)
+- Code: [https://github.com/Evan810828/ADInteractome](https://github.com/Evan810828/ADInteractome)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7535740254620938240](https://www.linkedin.com/feed/update/urn:li:share:7535740254620938240)
 
 #### BRIDGE-GRN
 Role-aware bi-tower graph learning framework separating undirected graph-context encoding from role-specific directional decoding to infer directed gene regulatory networks from scRNA-seq, using cross-view contrastive regularization for robustness to noisy supervision.
@@ -1505,6 +1517,12 @@ A Bayesian method to infer copy number clones from single-cell RNA and ATAC sequ
 - Paper: [https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011557](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011557)
 - Code: [https://caravagnalab.github.io/rcongas/](https://caravagnalab.github.io/rcongas/)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7141049840209215489/](https://www.linkedin.com/feed/update/urn:li:share:7141049840209215489/)
+
+#### Echidna
+Echidna integrates bulk whole-genome sequencing with single-cell RNA-seq in a Bayesian model to infer cluster-specific copy-number alterations, clonal structure, and gene-dosage effects.
+- Paper: [https://doi.org/10.1038/s41592-026-03279-4](https://doi.org/10.1038/s41592-026-03279-4)
+- Code: [https://github.com/azizilab/echidna](https://github.com/azizilab/echidna)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7537157089530494978](https://www.linkedin.com/feed/update/urn:li:share:7537157089530494978)
 
 #### GEMLI
 Gene Expression Memory-based Lineage Inference: computational pipeline predicting cell lineages from single-cell data without barcoding, using genes with stable expression to trace ancestry.
@@ -3387,6 +3405,12 @@ PANGEA is a single-cell and spatial reference atlas and toolkit for comparing ce
 - Code: [https://github.com/srkim727/pangeapy](https://github.com/srkim727/pangeapy)
 - Website: [https://pangeapy.org/](https://pangeapy.org/)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7534909774702891009](https://www.linkedin.com/feed/update/urn:li:ugcPost:7534909774702891009)
+
+#### pannda
+pannda is an interactive atlas for exploring cell-type-resolved proteomic changes in Alzheimer’s disease models alongside single-cell RNA-seq findings.
+- Paper: [https://www.cell.com/neuron/fulltext/S0896-6273(26)00815-9](https://www.cell.com/neuron/fulltext/S0896-6273(26)00815-9)
+- Website: [https://penglab.shinyapps.io/pannda](https://penglab.shinyapps.io/pannda)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7535431208407601152](https://www.linkedin.com/feed/update/urn:li:share:7535431208407601152)
 
 #### rapids-singlecell
 GPU-accelerated framework for scalable single-cell analysis operating directly on AnnData.
