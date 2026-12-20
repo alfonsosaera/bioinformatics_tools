@@ -107,6 +107,12 @@ Single-cell RNA-seq workflow that combines targeted RNA capture (RoCKseq) with r
 - Paper: [https://doi.org/10.1038/s41467-025-66248-z](https://doi.org/10.1038/s41467-025-66248-z)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7426662762916851712](https://www.linkedin.com/feed/update/urn:li:share:7426662762916851712)
 
+#### scBiopsy-seq
+Living-cell nanopipette biopsy and digital microfluidics platform for repeated single-cell RNA sequencing from the same viable cell.
+- Paper: [https://www.nature.com/articles/s41589-026-02375-y](https://www.nature.com/articles/s41589-026-02375-y)
+- Code: [https://github.com/linl-linl/scBiopsy-seq](https://github.com/linl-linl/scBiopsy-seq)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7539968105104539648](https://www.linkedin.com/feed/update/urn:li:share:7539968105104539648)
+
 #### scComplete-seq
 ScComplete-seq, recently published in Nucleic Acids Research by Fatma Betül Dinçaslan, Shaun Wei Yang Ngang, Rui Zhen Tan & Lih Feng, made a remarkable advance in automated high-throughput single-cell total transcriptome profiling.
 - Paper: [https://academic.oup.com/nar/article/53/14/gkaf699/8208114](https://academic.oup.com/nar/article/53/14/gkaf699/8208114)
@@ -720,7 +726,9 @@ Metacell-pooling framework for differential gene expression testing in single-ce
 - Paper: [https://academic.oup.com/nargab/article/8/4/lqag128/8960103](https://academic.oup.com/nargab/article/8/4/lqag128/8960103)
 - Code: [https://github.com/sii-scRNA-Seq/CellDEEP](https://github.com/sii-scRNA-Seq/CellDEEP)
 - Code: [https://github.com/YiyiChen0328/CellDEEP_analysis](https://github.com/YiyiChen0328/CellDEEP_analysis)
-- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7525948196112711682](https://www.linkedin.com/feed/update/urn:li:ugcPost:7525948196112711682)
+- LinkedIn posts:
+  - [https://www.linkedin.com/feed/update/urn:li:ugcPost:7525948196112711682](https://www.linkedin.com/feed/update/urn:li:ugcPost:7525948196112711682)
+  - [https://www.linkedin.com/feed/update/urn:li:share:7538615710353133568](https://www.linkedin.com/feed/update/urn:li:share:7538615710353133568)
 
 #### ClustoCell
 Reference-free method discovers cell states and marker genes from single-cell transcriptomes using within-cell transcriptional architecture.
@@ -1126,6 +1134,13 @@ Organism-level reference of consensus human gene programs annotated with hub gen
 - Code: [https://github.com/MaShisongLab/GeneProgramDictionary](https://github.com/MaShisongLab/GeneProgramDictionary)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7461851374541111296](https://www.linkedin.com/feed/update/urn:li:ugcPost:7461851374541111296)
 
+#### PathwayBench
+Benchmark framework and decision-support app comparing pseudobulk single-cell pathway activity scoring methods by biological relevance and robustness.
+- Paper: [https://link.springer.com/article/10.1186/s12859-026-06632-8](https://link.springer.com/article/10.1186/s12859-026-06632-8)
+- Code: [https://github.com/FADHLyemen/PathwayBench](https://github.com/FADHLyemen/PathwayBench)
+- Website: [https://pathwaybench-xrdxczzdpeahvcinxwbrcq.streamlit.app](https://pathwaybench-xrdxczzdpeahvcinxwbrcq.streamlit.app)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7539693799363497985](https://www.linkedin.com/feed/update/urn:li:share:7539693799363497985)
+
 #### scImmuneCo
 scImmuneCo is a reference atlas of cell-type-specific co-expression modules for decoding immune responses from single-cell and bulk RNA-seq.
 - Paper: [https://academic.oup.com/bib/article/27/4/bbag366/8726034](https://academic.oup.com/bib/article/27/4/bbag366/8726034)
@@ -1288,6 +1303,13 @@ A graph-attentive GAN that generates synthetic scRNA-seq data seeded from high-a
 - Code: [https://github.com/RitwikGanguly/GARAGE](https://github.com/RitwikGanguly/GARAGE)
 - Website: [https://garage-docs.readthedocs.io/en/latest/](https://garage-docs.readthedocs.io/en/latest/)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7519384989860339713](https://www.linkedin.com/feed/update/urn:li:ugcPost:7519384989860339713)
+
+#### PathwayBench
+Benchmark framework and decision-support app comparing pseudobulk single-cell pathway activity scoring methods by biological relevance and robustness.
+- Paper: [https://link.springer.com/article/10.1186/s12859-026-06632-8](https://link.springer.com/article/10.1186/s12859-026-06632-8)
+- Code: [https://github.com/FADHLyemen/PathwayBench](https://github.com/FADHLyemen/PathwayBench)
+- Website: [https://pathwaybench-xrdxczzdpeahvcinxwbrcq.streamlit.app](https://pathwaybench-xrdxczzdpeahvcinxwbrcq.streamlit.app)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7539693799363497985](https://www.linkedin.com/feed/update/urn:li:share:7539693799363497985)
 
 #### ReconEval
 ReconEval is a benchmark framework to systematically evaluate how well different single-cell latent representations support reconstruction of gene expression, including after latent-space perturbation modeling.
@@ -2162,6 +2184,15 @@ Single-nucleus barcoding technology for multimodal spatial genomics, tagging nuc
   - [https://www.linkedin.com/feed/update/urn:li:share:7203325904637304832/](https://www.linkedin.com/feed/update/urn:li:share:7203325904637304832/)
   - [https://www.linkedin.com/feed/update/urn:li:share:7162081811680878593/](https://www.linkedin.com/feed/update/urn:li:share:7162081811680878593/)
   - [https://www.linkedin.com/feed/update/urn:li:share:7144990445809418241/](https://www.linkedin.com/feed/update/urn:li:share:7144990445809418241/)
+
+#### Spl-ISO-Seq2
+Stereo-seq-based spatial long-read transcriptomics protocol for near-single-cell-resolution isoform mapping in tissue.
+- Paper: [https://doi.org/10.1038/s41592-026-03211-w](https://doi.org/10.1038/s41592-026-03211-w)
+- Code: [https://github.com/algbio/spl-IsoQuant](https://github.com/algbio/spl-IsoQuant)
+- Code: [https://github.com/tilgnerlab/Spl-IsoFind](https://github.com/tilgnerlab/Spl-IsoFind)
+- Code: [https://github.com/tilgnerlab/Spl-IsoFind_reproducibility](https://github.com/tilgnerlab/Spl-IsoFind_reproducibility)
+- Website: [https://spatialisoforms.weill.cornell.edu](https://spatialisoforms.weill.cornell.edu)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7538276969453387776](https://www.linkedin.com/feed/update/urn:li:share:7538276969453387776)
 
 ### Preprocessing & Quality Control
 
@@ -3052,6 +3083,13 @@ Comprehensive benchmarking framework evaluating 21 spatial deconvolution and 18 
 
 ### Single-cell Foundation Models
 
+#### ALiAS
+Embeds single-cell expression profiles, metadata and biomedical text in a shared semantic space for functional cell-state analysis.
+- Paper: [https://link.springer.com/article/10.1186/s13059-026-04353-y](https://link.springer.com/article/10.1186/s13059-026-04353-y)
+- Code: [https://github.com/MariaKrissmer/alias](https://github.com/MariaKrissmer/alias)
+- Website: [https://zenodo.org/records/24083771](https://zenodo.org/records/24083771)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7539351670149812224](https://www.linkedin.com/feed/update/urn:li:share:7539351670149812224)
+
 #### Cell2Sentence (C2S-Scale)
 Cell2Sentence (C2S) framework represents scRNA-seq profiles as textual “cell sentences,” to train Large Language Models (LLMs) on a corpus comprising over one billion tokens of transcriptomic data, biological text, and metadata. Scaling the model to 27 billion parameters yields consistent improvements in predictive and generative capabilities and supports advanced downstream tasks that require synthesis of information across multi-cellular contexts. The C2S-Scale models were developed in collaboration with Google Research and Google DeepMind.
 - Paper: [https://www.biorxiv.org/content/10.1101/2023.09.11.557287v4](https://www.biorxiv.org/content/10.1101/2023.09.11.557287v4)
@@ -3374,6 +3412,12 @@ Comprehensive, reproducible, and accessible single-cell data analysis workflow i
 - Paper: [https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giad091/7330891?login=false](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giad091/7330891?login=false)
 - Code: [https://github.com/sinanugur/cellsnake](https://github.com/sinanugur/cellsnake)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7128653871987515393/](https://www.linkedin.com/feed/update/urn:li:share:7128653871987515393/)
+
+#### CyteArc
+Cloud-native framework for in-place analysis of large single-cell atlases using dual-orientation Zarr storage and provenance-linked immutable artifacts.
+- Paper: [https://doi.org/10.64898/2026.11.24.768888](https://doi.org/10.64898/2026.11.24.768888)
+- Code: [https://github.com/NygenAnalytics/CyteArc](https://github.com/NygenAnalytics/CyteArc)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7538986900301463552](https://www.linkedin.com/feed/update/urn:li:share:7538986900301463552)
 
 #### h5adify
 Search, download, and convert public single-cell / spatial datasets into standardized .h5ad (AnnData) with consistent metadata fields (.obs).
