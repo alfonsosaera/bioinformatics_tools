@@ -153,6 +153,12 @@ Secretion-Encoded single-cell Sequencing: captures individual cells together wit
 - Website: [https://www.partillion.com/secseq](https://www.partillion.com/secseq)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7158413844564844545/](https://www.linkedin.com/feed/update/urn:li:share:7158413844564844545/)
 
+#### SEQURNA
+SEQURNA is a synthetic thermostable RNase inhibitor used during single-cell RNA-seq library preparation to preserve RNA and reduce off-target amplification.
+- Paper: [https://doi.org/10.1038/s41467-024-52717-4](https://doi.org/10.1038/s41467-024-52717-4)
+- Code: [https://github.com/reiniuslab/SEQURNA](https://github.com/reiniuslab/SEQURNA)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7540813693043945472](https://www.linkedin.com/feed/update/urn:li:share:7540813693043945472)
+
 #### Single-cell multiplexing
 Comparison of 10x Genomics CellPlex and Parse Biosciences Evercode multiplexing approaches for on downstream analysis using cerebellar organoids
 - Paper: [https://doi.org/10.1016/j.isci.2026.114780](https://doi.org/10.1016/j.isci.2026.114780)
@@ -1576,6 +1582,13 @@ Method to infer ploidy and replication status from shallow single-cell DNA seque
 - Code: [https://github.com/markowetzlab/scDNAseq-workflow](https://github.com/markowetzlab/scDNAseq-workflow)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7180203043362140161/](https://www.linkedin.com/feed/update/urn:li:share:7180203043362140161/)
 
+#### scDeepVariant
+scDeepVariant calls germline variants from single-cell and single-nucleus RNA-seq reads using a deep-learning model augmented with population allele frequencies.
+- Paper: [https://academic.oup.com/nargab/article/8/4/lqag134/9201563](https://academic.oup.com/nargab/article/8/4/lqag134/9201563)
+- Code: [https://github.com/Ilia-Buralkin/scDeepVariant](https://github.com/Ilia-Buralkin/scDeepVariant)
+- Website: [https://huggingface.co/StaticMaster/scDeepVariant](https://huggingface.co/StaticMaster/scDeepVariant)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7541152420106637312](https://www.linkedin.com/feed/update/urn:li:share:7541152420106637312)
+
 #### SCITE-RNA
 SCITE-RNA is a maximum-likelihood method that uses scRNA-seq SNV read counts to infer tumor single-cell phylogenies and genotypes.
 - Paper: [https://doi.org/10.1186/s13059-026-04123-w](https://doi.org/10.1186/s13059-026-04123-w)
@@ -2228,6 +2241,13 @@ Modular pipeline for processing large-scale spatial transcriptomics datasets.
 - Paper: [https://doi.org/10.64898/2026.01.09.698732](https://doi.org/10.64898/2026.01.09.698732)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:ugcPost:7429557340145737729](https://www.linkedin.com/feed/update/urn:li:ugcPost:7429557340145737729)
 
+#### SegTraQ
+SegTraQ quantifies segmentation and transcript-assignment quality in spatial transcriptomics using complementary metrics on SpatialData objects for method evaluation and quality control.
+- Paper: [https://www.biorxiv.org/content/10.64898/2026.12.08.772380v1](https://www.biorxiv.org/content/10.64898/2026.12.08.772380v1)
+- Code: [https://github.com/LazDaria/SegTraQ](https://github.com/LazDaria/SegTraQ)
+- Website: [https://lazdaria.github.io/SegTraQ](https://lazdaria.github.io/SegTraQ)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7541538764934864896](https://www.linkedin.com/feed/update/urn:li:share:7541538764934864896)
+
 #### SEraster
 Preprocessing framework for spatial omics, enhances the scalability and efficiency of analyzing large spatial omics datasets by employing a rasterization strategy that aggregates cellular data into spatial pixels.
 - Paper: [https://academic.oup.com/bioinformatics/article/40/7/btae412/7696710](https://academic.oup.com/bioinformatics/article/40/7/btae412/7696710)
@@ -2845,6 +2865,13 @@ Systematic head-to-head comparison of CosMx, MERFISH and Xenium (unimodal and mu
 - Paper: [https://www.nature.com/articles/s41467-025-63414-1](https://www.nature.com/articles/s41467-025-63414-1)
 - Code: [https://github.com/KChen-lab/ST_Comparison](https://github.com/KChen-lab/ST_Comparison)
 - LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7378820116454666240](https://www.linkedin.com/feed/update/urn:li:share:7378820116454666240)
+
+#### SegTraQ
+SegTraQ quantifies segmentation and transcript-assignment quality in spatial transcriptomics using complementary metrics on SpatialData objects for method evaluation and quality control.
+- Paper: [https://www.biorxiv.org/content/10.64898/2026.12.08.772380v1](https://www.biorxiv.org/content/10.64898/2026.12.08.772380v1)
+- Code: [https://github.com/LazDaria/SegTraQ](https://github.com/LazDaria/SegTraQ)
+- Website: [https://lazdaria.github.io/SegTraQ](https://lazdaria.github.io/SegTraQ)
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7541538764934864896](https://www.linkedin.com/feed/update/urn:li:share:7541538764934864896)
 
 #### SimSpace
 Hierarchical spatial omics simulator using a factorized generative model that separates locations, phenotypes, and molecular profiles, with reference-free and reference-based modes to benchmark deconvolution and spatially-variable-gene methods. 
